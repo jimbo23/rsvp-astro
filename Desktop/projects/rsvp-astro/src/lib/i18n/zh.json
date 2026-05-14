@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "home": "首页",
+    "details": "婚礼详情",
+    "rsvp": "回覆",
+    "gallery": "相册"
+  },
+  "hero": {
+    "title": "Kiefer & Caryin",
+    "subtitle": "我们要结婚了",
+    "date": "敬请期待",
+    "cta": "立即回覆",
+    "countdown": {
+      "days": "天",
+      "hours": "时",
+      "minutes": "分",
+      "seconds": "秒"
+    }
+  },
+  "details": {
+    "title": "婚礼详情",
+    "ceremony": "婚礼仪式",
+    "reception": "婚宴",
+    "dressCode": "着装要求",
+    "dressCodeDesc": "正式着装",
+    "venue": "地点",
+    "time": "时间",
+    "gettingThere": "交通指南"
+  },
+  "rsvp": {
+    "title": "回覆",
+    "subtitle": "期待与您共同庆祝",
+    "name": "姓名",
+    "namePlaceholder": "请输入您的全名",
+    "email": "电子邮件",
+    "emailPlaceholder": "your@email.com",
+    "attending": "您是否出席？",
+    "yes": "欣然接受",
+    "no": "遗憾婉拒",
+    "maybe": "尚未确定",
+    "dietary": "饮食要求",
+    "dietaryPlaceholder": "是否有过敏或饮食需求？",
+    "plusOne": "是否携伴出席？",
+    "plusOneName": "同伴姓名",
+    "plusOneDietary": "同伴饮食要求",
+    "songRequest": "点歌",
+    "songRequestPlaceholder": "哪首歌能让您跳起来？",
+    "message": "给新人的祝福",
+    "messagePlaceholder": "写下您的祝福...",
+    "submit": "提交回覆",
+    "submitting": "提交中...",
+    "success": "谢谢您！",
+    "successMessage": "您的回覆已收到。我们迫不及待与您共同庆祝！"
+  },
+  "gallery": {
+    "title": "我们的故事"
+  },
+  "language": {
+    "toggle": "EN"
+  },
+  "envelope": {
+    "tapToOpen": "点击打开",
+    "skipToRsvp": "直接回覆"
+  },
+  "previewB": {
+    "tapToOpen": "点击打开",
+    "skipToRsvp": "直接回覆",
+    "cover": {
+      "families": "携手双方家庭",
+      "groom": "Kiefer",
+      "bride": "Caryin",
+      "request": "诚邀您出席",
+      "marriage": "我们的婚礼庆典",
+      "date": "2027年1月2日"
+    },
+    "details": {
+      "title": "婚礼详情",
+      "ceremony": "婚礼仪式",
+      "date": "2027年1月2日",
+      "venue": "Copper Mansion @ Monkey Canopy",
+      "reception": "婚宴",
+      "receptionDesc": "晚宴及庆祝活动随后举行",
+      "dressCode": "着装要求",
+      "dressCodeDesc": "正式着装"
+    },
+    "gallery": {
+      "title": "我们的故事",
+      "firstDate": "第一次约会",
+      "proposal": "求婚",
+      "adventures": "冒险旅程",
+      "home": "我们的家",
+      "caption": "每一刻都引领我们走到这里"
+    },
+    "rsvp": {
+      "title": "回覆",
+      "subtitle": "期待与您共同庆祝",
+      "name": "姓名",
+      "namePlaceholder": "请输入您的全名",
+      "email": "电子邮件",
+      "emailPlaceholder": "your@email.com",
+      "phone": "电话号码",
+      "phonePlaceholder": "8123 4567",
+      "attending": "您是否出席？",
+      "accept": "欣然接受",
+      "decline": "遗憾婉拒",
+      "continue": "继续",
+      "sendRsvp": "提交回覆",
+      "sending": "提交中...",
+      "moreDetails": "再补充一些信息，",
+      "dietary": "饮食要求",
+      "dietaryPlaceholder": "如：素食、坚果过敏",
+      "dietaryOption": {
+        "None": "无限制",
+        "Vegetarian": "素食"
+      },
+      "plusOne": "宾客",
+      "addGuest": "添加宾客",
+      "remove": "移除",
+      "guestName": "宾客姓名",
+      "guestNamePlaceholder": "同伴的全名",
+      "guestDietary": "宾客饮食要求",
+      "guestDietaryPlaceholder": "是否有饮食需求",
+      "songRequest": "点歌",
+      "songRequestPlaceholder": "哪首歌能让您跳起来？",
+      "back": "返回",
+      "thankYou": "谢谢您！",
+      "successAccept": "我们迫不及待与您共同庆祝。",
+      "successDecline": "我们会想念您的，感谢您的回覆。"
+    }
+  }
+}

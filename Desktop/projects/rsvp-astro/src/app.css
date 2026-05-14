@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1a1a2e;
+  --color-navy-light: #25253e;
+  --color-navy-dark: #12121f;
+  --color-navy-900: #0d1b2a;
+  --color-navy-950: #070f1a;
+  --color-gold: #d4af37;
+  --color-gold-light: #e8c84a;
+  --color-gold-dark: #b8960e;
+  --color-gold-300: #f2d68a;
+  --color-gold-400: #c9a84c;
+  --color-gold-500: #a67c2e;
+  --color-champagne: #f7e7ce;
+  --color-champagne-light: #fdf5e6;
+  --color-champagne-dark: #e8d5b0;
+  --color-cream: #fffef9;
+  --color-rose: #e8b4b8;
+  --color-rose-light: #f5d5d8;
+  --color-sage: #9caf88;
+
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-sans: 'Montserrat', sans-serif;
+  --font-display: 'Italiana', serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-navy);
+  color: var(--color-champagne);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

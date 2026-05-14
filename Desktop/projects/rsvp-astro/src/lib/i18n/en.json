@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "home": "Home",
+    "details": "Details",
+    "rsvp": "RSVP",
+    "gallery": "Gallery"
+  },
+  "hero": {
+    "title": "Kiefer & Caryin",
+    "subtitle": "We're getting married",
+    "date": "Coming Soon",
+    "cta": "RSVP Now",
+    "countdown": {
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "seconds": "Seconds"
+    }
+  },
+  "details": {
+    "title": "Wedding Details",
+    "ceremony": "Ceremony",
+    "reception": "Reception",
+    "dressCode": "Dress Code",
+    "dressCodeDesc": "Formal attire",
+    "venue": "Venue",
+    "time": "Time",
+    "gettingThere": "Getting There"
+  },
+  "rsvp": {
+    "title": "RSVP",
+    "subtitle": "We'd love to celebrate with you",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "email": "Email",
+    "emailPlaceholder": "your@email.com",
+    "attending": "Will you attend?",
+    "yes": "Joyfully Accept",
+    "no": "Regretfully Decline",
+    "maybe": "Not Sure Yet",
+    "dietary": "Dietary Requirements",
+    "dietaryPlaceholder": "Any allergies or dietary needs?",
+    "plusOne": "Bringing a plus one?",
+    "plusOneName": "Plus One's Name",
+    "plusOneDietary": "Plus One's Dietary Requirements",
+    "songRequest": "Song Request",
+    "songRequestPlaceholder": "What song gets you on the dance floor?",
+    "message": "Message to the Couple",
+    "messagePlaceholder": "Share your wishes...",
+    "submit": "Send RSVP",
+    "submitting": "Sending...",
+    "success": "Thank You!",
+    "successMessage": "Your RSVP has been received. We can't wait to celebrate with you!"
+  },
+  "gallery": {
+    "title": "Our Story"
+  },
+  "language": {
+    "toggle": "中文"
+  },
+  "envelope": {
+    "tapToOpen": "Tap to open",
+    "skipToRsvp": "Skip to RSVP"
+  },
+  "previewB": {
+    "tapToOpen": "Tap to open",
+    "skipToRsvp": "Skip to RSVP",
+    "cover": {
+      "families": "Together with their families",
+      "groom": "Kiefer",
+      "bride": "Caryin",
+      "request": "Request the pleasure of your company",
+      "marriage": "at the celebration of their marriage",
+      "date": "2 January 2027"
+    },
+    "details": {
+      "title": "Wedding Details",
+      "ceremony": "Ceremony",
+      "date": "2nd January 2027",
+      "venue": "Copper Mansion @ Monkey Canopy",
+      "reception": "Reception",
+      "receptionDesc": "Dinner and celebration to follow",
+      "dressCode": "Dress Code",
+      "dressCodeDesc": "Formal attire"
+    },
+    "gallery": {
+      "title": "Our Story",
+      "firstDate": "Our first date",
+      "proposal": "The proposal",
+      "adventures": "Adventures",
+      "home": "Our home",
+      "caption": "Every moment led us here"
+    },
+    "rsvp": {
+      "title": "RSVP",
+      "subtitle": "We'd love to celebrate with you",
+      "name": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone",
+      "phonePlaceholder": "8123 4567",
+      "attending": "Will you attend?",
+      "accept": "Joyfully Accept",
+      "decline": "Regretfully Decline",
+      "continue": "Continue",
+      "sendRsvp": "Send RSVP",
+      "sending": "Sending...",
+      "moreDetails": "A few more details,",
+      "dietary": "Dietary requirements",
+      "dietaryPlaceholder": "e.g. Vegetarian, nut allergy",
+      "dietaryOption": {
+        "None": "No restrictions",
+        "Vegetarian": "Vegetarian"
+      },
+      "plusOne": "Guests",
+      "addGuest": "Add guest",
+      "remove": "Remove",
+      "guestName": "Guest name",
+      "guestNamePlaceholder": "Their full name",
+      "guestDietary": "Guest dietary",
+      "guestDietaryPlaceholder": "Any dietary needs",
+      "songRequest": "Song request",
+      "songRequestPlaceholder": "What gets you on the dance floor?",
+      "back": "Back",
+      "thankYou": "Thank You!",
+      "successAccept": "We can't wait to celebrate with you.",
+      "successDecline": "We'll miss you, but thank you for letting us know."
+    }
+  }
+}
